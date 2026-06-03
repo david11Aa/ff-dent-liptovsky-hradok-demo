@@ -1,0 +1,1 @@
+# ff-dent-liptovsky-hradok-demo
